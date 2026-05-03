@@ -1,0 +1,27 @@
+
+BUSINESS RECOMMENDATIONS REPORT
+
+Overall Churn Rate: 26.54%
+Model Accuracy: 80.64%
+ROC-AUC Score: 84.65%
+
+Important Findings:
+1. Month-to-month contract customers have higher churn risk.
+   Month-to-month churn rate: 42.71%
+   One/Two-year contract churn rate: 6.76%
+
+2. Customers with low tenure are more likely to churn.
+   Business should focus on new customers during the first few months.
+
+3. Customers paying high monthly charges need special attention.
+   Retention offers, discounts, or better service plans can reduce churn.
+
+4. Electronic check users often show higher churn tendency.
+   Business can encourage stable automatic payment methods.
+
+Retention Strategies:
+- Give loyalty benefits to month-to-month customers.
+- Offer discounts to high-risk customers.
+- Improve customer support for new customers.
+- Promote long-term contracts with attractive plans.
+- Track churn probability monthly using this model.

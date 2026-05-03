@@ -1,0 +1,28 @@
+
+WEEK 9 PROJECT: CUSTOMER CHURN ANALYSIS USING DATA ANALYTICS
+
+MODEL USED: Logistic Regression
+
+Accuracy Score: 0.8064
+ROC-AUC Score: 0.8465
+
+Confusion Matrix:
+[[1160  134]
+ [ 207  260]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    No Churn       0.85      0.90      0.87      1294
+       Churn       0.66      0.56      0.60       467
+
+    accuracy                           0.81      1761
+   macro avg       0.75      0.73      0.74      1761
+weighted avg       0.80      0.81      0.80      1761
+
+
+Interpretation:
+- Accuracy shows overall correct predictions made by the model.
+- Confusion matrix shows actual vs predicted churn customers.
+- Precision, recall, and F1-score help evaluate churn prediction quality.
+- ROC-AUC shows how well the model separates churn and non-churn customers.
